@@ -1,0 +1,9 @@
+node_modules/
+.vercel/
+.railway/
+api/
+src/
+vercel.json
+wrangler.toml
+key_pool_cache.json
+local_gateway.py

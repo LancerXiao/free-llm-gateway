@@ -1,0 +1,17 @@
+{
+  "name": "free-llm-gateway",
+  "version": "1.0.0",
+  "private": true,
+  "description": "免费 AI API 统一网关 — 自动抓取 Key 池、轮转切换、单一 Key 认证",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "deploy:vercel": "vercel --prod",
+    "deploy:railway": "railway up"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  },
+  "devDependencies": {}
+}
